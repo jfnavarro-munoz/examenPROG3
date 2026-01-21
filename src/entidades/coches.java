@@ -24,6 +24,8 @@ public class coches {
 	public String getMarca() {
 		return marca;
 	}
+
+	
 	public void setMarca(String marca) {
 		this.marca = marca;
 	}
@@ -53,6 +55,10 @@ public class coches {
 	}
 
 
-	
+	@Override
+	public String toString() {
+		return "coches [matricula=" + matricula + ", tipo=" + tipo + ", idcoche=" + idcoche + ", fechaAltacoche="
+				+ fechaAltacoche + ", marca=" + marca + "]";
 	
 }
+	}
